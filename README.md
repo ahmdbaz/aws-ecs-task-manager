@@ -17,9 +17,6 @@ just a Docker container running on Fargate behind a Load Balancer.
 - IAM — ECS task execution role
 - Terraform — all infrastructure as code
 
-## Live API
-http://task-manager-alb-1330995536.eu-central-1.elb.amazonaws.com
-
 ## API Endpoints
 POST /register        → create account
 POST /login           → returns JWT token
@@ -88,17 +85,6 @@ terraform destroy
 - How ALB health checks determine if a container is ready to receive traffic
 - How Terraform provisions container infrastructure in the correct dependency order
 - The difference between running an app directly on EC2 vs running it in a container
-
-## Repo Structure
-aws-ecs-task-manager/
-├── app/
-│   ├── app.py            ← Flask API
-│   ├── requirements.txt
-│   └── Dockerfile
-└── terraform/
-├── main.tf           ← all 22 AWS resources
-├── variables.tf
-└── outputs.tf
 
 ## Author
 Made by Ahmed Mohammed Baz
